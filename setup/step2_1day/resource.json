@@ -1,0 +1,23 @@
+{
+  "command": [
+    "/root/autodl-tmp/WenHai/envs/wenhai/bin/python",
+    "-I",
+    "inference.py",
+    "--forcing_path",
+    "sample_ERA5_1day.nc",
+    "--init_path",
+    "sample_GLORYS_23lev.nc",
+    "--output_path",
+    "./init_20190101_1day/"
+  ],
+  "cwd": "/root/autodl-tmp/WenHai",
+  "CUDA_VISIBLE_DEVICES": "0",
+  "gpu_peak_mib": 20706,
+  "main_vmhwm_peak_kib": 18340112,
+  "tree_rss_peak_kib": 108912156,
+  "exit_code": 0,
+  "elapsed_s": 105.1,
+  "gpu_samples_n": 102,
+  "main_vmhwm_peak_gib": 17.49,
+  "tree_rss_peak_gib": 103.87
+}

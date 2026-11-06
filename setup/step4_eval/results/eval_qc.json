@@ -1,0 +1,28 @@
+{
+  "leads": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "n_level_rows": 1023,
+  "n_summary_rows": 55,
+  "n_coverage_rows": 1023,
+  "n_range_rows": 1023,
+  "total_model_nonfinite": 0,
+  "all_expected_metrics_finite": true,
+  "self_check": {
+    "performed": true,
+    "independent_rmse": 0.3887275311755007,
+    "csv_rmse": 0.3887275311755007,
+    "relative_diff": 0.0,
+    "passed": true
+  }
+}

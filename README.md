@@ -82,3 +82,10 @@ We thank the ECMWF for providing ERA5 reanalysis (https://doi.org/10.24381/cds.a
 Hersbach, H., Bell, B., Berrisford, P., Biavati, G., Horányi, A., Muñoz Sabater, J., Nicolas, J., Peubey, C., Radu, R., Rozum, I., Schepers, D., Simmons, A., Soci, C., Dee, D., Thépaut, J-N. (2023): ERA5 hourly data on single levels from 1940 to present. Copernicus Climate Change Service (C3S) Climate Data Store (CDS), DOI: [10.24381/cds.adbb2d47](https://doi.org/10.24381/cds.adbb2d47) (Accessed on 18-NOV-2024)
 
 Jean-Michel L, Eric G, Romain B-B, Gilles G, Angélique M, Marie D, Clément B, Mathieu H, Olivier LG, Charly R, Tony C, Charles-Emmanuel T, Florent G, Giovanni R, Mounir B, Yann D and Pierre-Yves LT (2021) The Copernicus Global 1/12° Oceanic and Sea Ice GLORYS12 Reanalysis. *Front. Earth Sci.* 9:698876. doi: [10.3389/feart.2021.698876](https://doi.org/10.3389/feart.2021.698876)
+
+## Reproduction in this repository
+
+This repository also contains a reproduction of the official 2019-01-01 sample
+(1-day and 10-day runs) with a GLORYS12V1 truth evaluation and a persistence
+baseline. See [REPRODUCTION.md](REPRODUCTION.md), the records under
+[`setup/`](setup/), and the evaluation scripts under [`eval/`](eval/).

@@ -1,0 +1,27 @@
+# Official large assets and local runtime environment
+/WenHai.onnx
+/WenHai_env.tgz
+/sample_ERA5_d0.083.nc
+/sample_GLORYS_23lev.nc
+/mask_GLORYS.nc
+/max_GLORYS.npy
+/min_GLORYS.npy
+/max_flux.npy
+/min_flux.npy
+/envs/
+/*.download
+/*.download.json
+/*.download.tmp
+/*.part
+/setup/*.conda
+# Generated forcing subset and forecast outputs
+/sample_ERA5_1day.nc
+/init_*/
+# Large derived evaluation fields (regenerate with eval/ scripts)
+/setup/step4_eval/results/*.nc
+/setup/step4_eval/results/*.npz
+# Local evaluation workspace, logs and virtual environment
+/eval/venv/
+/eval/logs/
+/eval/__pycache__/
+__pycache__/

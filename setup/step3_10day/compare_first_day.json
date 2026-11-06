@@ -1,0 +1,77 @@
+{
+  "one": "init_20190101_1day/fcst20190102/fcst20190102_lead1_byWenHai.nc",
+  "ten": "init_20190101_10day/fcst20190102/fcst20190102_lead1_byWenHai.nc",
+  "vars": {
+    "thetao": {
+      "pairwise_equal": true,
+      "shape_equal": true,
+      "nan_mismatch": 0,
+      "ocean_points": 132809550,
+      "n_diff": 0,
+      "n_diff_gt_1e_6": 0,
+      "n_diff_gt_1e_3": 0,
+      "max_abs_diff": 0.0,
+      "mean_abs_diff": 0.0,
+      "rmse": 0.0
+    },
+    "so": {
+      "pairwise_equal": true,
+      "shape_equal": true,
+      "nan_mismatch": 0,
+      "ocean_points": 132809550,
+      "n_diff": 0,
+      "n_diff_gt_1e_6": 0,
+      "n_diff_gt_1e_3": 0,
+      "max_abs_diff": 0.0,
+      "mean_abs_diff": 0.0,
+      "rmse": 0.0
+    },
+    "uo": {
+      "pairwise_equal": true,
+      "shape_equal": true,
+      "nan_mismatch": 0,
+      "ocean_points": 132787218,
+      "n_diff": 0,
+      "n_diff_gt_1e_6": 0,
+      "n_diff_gt_1e_3": 0,
+      "max_abs_diff": 0.0,
+      "mean_abs_diff": 0.0,
+      "rmse": 0.0
+    },
+    "vo": {
+      "pairwise_equal": true,
+      "shape_equal": true,
+      "nan_mismatch": 0,
+      "ocean_points": 132787219,
+      "n_diff": 0,
+      "n_diff_gt_1e_6": 0,
+      "n_diff_gt_1e_3": 0,
+      "max_abs_diff": 0.0,
+      "mean_abs_diff": 0.0,
+      "rmse": 0.0
+    },
+    "zos": {
+      "pairwise_equal": true,
+      "shape_equal": true,
+      "nan_mismatch": 0,
+      "ocean_points": 6146048,
+      "n_diff": 0,
+      "n_diff_gt_1e_6": 0,
+      "n_diff_gt_1e_3": 0,
+      "max_abs_diff": 0.0,
+      "mean_abs_diff": 0.0,
+      "rmse": 0.0
+    }
+  },
+  "time_one": [
+    "2019-01-02T00:00:00.000000000"
+  ],
+  "time_ten": [
+    "2019-01-02T00:00:00.000000000"
+  ],
+  "coords_equal": {
+    "depth": true,
+    "latitude": true,
+    "longitude": true
+  }
+}

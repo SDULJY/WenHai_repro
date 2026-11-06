@@ -1,0 +1,57 @@
+[
+  {
+    "id": "1IoCEq5mk9lHjvjC012PutOcv7SyPAIc8",
+    "name": "inference.py",
+    "size": 7128
+  },
+  {
+    "id": "1PjvdxQtaXJi9TxTd6oyNkTdcC4mN5GVm",
+    "name": "mask_GLORYS.nc",
+    "size": 6031882
+  },
+  {
+    "id": "1tgW-kpCavHGGHpmMW4_9jjqz9bsknPBc",
+    "name": "max_flux.npy",
+    "size": 192
+  },
+  {
+    "id": "1o7iHz5VuJLrKVlmfac4EKXkGyjfKK-64",
+    "name": "max_GLORYS.npy",
+    "size": 314
+  },
+  {
+    "id": "1SRV482nXj9tnVkDm-1JH0ElHHp9l-0ZR",
+    "name": "min_flux.npy",
+    "size": 192
+  },
+  {
+    "id": "1mXh7JEZvi42tW3bFttc7mbaURykQwWK1",
+    "name": "min_GLORYS.npy",
+    "size": 314
+  },
+  {
+    "id": "1SkeV0z_APLvC_H6xxDi_lDrRe0iQXlqw",
+    "name": "Readme.md",
+    "size": 6059
+  },
+  {
+    "id": "1f98XhgUJygQ73bkm3fCcz9Nq2IKXEnnJ",
+    "name": "sample_ERA5_d0.083.nc",
+    "size": 1481451124
+  },
+  {
+    "id": "18cwGP1UrM6DqUvgdcjzrOaQJXQYE8cHt",
+    "name": "sample_GLORYS_23lev.nc",
+    "size": 1652131395
+  },
+  {
+    "id": "1BMfoS4KJVXr9isth9PQgenroCeRqSa2l",
+    "name": "WenHai_env.tgz",
+    "size": 2289775723
+  },
+  {
+    "id": "1EwcB-_JG8X5h7jflkQ_66ZPvja7sznQD",
+    "name": "WenHai.onnx",
+    "size": 251047224
+  }
+]

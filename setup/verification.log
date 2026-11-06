@@ -1,0 +1,16 @@
+FILE OK: mask_GLORYS.nc
+FILE OK: max_flux.npy
+FILE OK: max_GLORYS.npy
+FILE OK: min_flux.npy
+FILE OK: min_GLORYS.npy
+FILE OK: sample_ERA5_d0.083.nc
+FILE OK: sample_GLORYS_23lev.nc
+FILE OK: WenHai_env.tgz
+FILE OK: WenHai.onnx
+ocean {'sizes': {'time': 1, 'longitude': 4320, 'latitude': 2041, 'depth': 23}, 'variables': ['zos', 'thetao', 'so', 'uo', 'vo']}
+forcing {'sizes': {'latitude': 2041, 'longitude': 4320, 'nbnd': 2, 'time': 10, 'bnds': 2}, 'variables': ['lat', 'lon', 'lat_bnds', 'lon_bnds', 'gw', 'area', 'd2m', 'msl', 'mtpr', 'ssr', 'strd', 't2m', 'time_bnds', 'u10', 'v10']}
+mask {'sizes': {'zidx': 93, 'latitude': 2041, 'longitude': 4320}, 'variables': ['mask']}
+AEROBULK and METPY OK
+ORT available providers: ['CUDAExecutionProvider', 'CPUExecutionProvider']
+GPU MODEL LOAD OK: [{'name': 'input.1', 'shape': [1, 93, 2041, 4320], 'type': 'tensor(float16)'}, {'name': 'input.3', 'shape': [1, 8, 2041, 4320], 'type': 'tensor(float16)'}]
+SETUP VERIFIED. No forecast executed.

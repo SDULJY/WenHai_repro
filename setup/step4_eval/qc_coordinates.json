@@ -1,0 +1,258 @@
+{
+  "date": "2019-01-01",
+  "raw": {
+    "path": "/root/autodl-tmp/wenhai_data/glorys_2019_truth/raw/glorys_2019-01-01.nc",
+    "bytes": 841017497,
+    "dims": {
+      "depth": 33,
+      "latitude": 2041,
+      "longitude": 4320,
+      "time": 1
+    },
+    "coords": {
+      "longitude": {
+        "first": -180.0,
+        "last": 179.9166717529297,
+        "n": 4320,
+        "ascending": true,
+        "duplicates": 0,
+        "step_min": 0.0833282470703125,
+        "step_max": 0.083343505859375
+      },
+      "latitude": {
+        "first": -80.0,
+        "last": 90.0,
+        "n": 2041,
+        "ascending": true,
+        "duplicates": 0
+      },
+      "depth": {
+        "first": 0.49402499198913574,
+        "last": 643.5667724609375,
+        "n": 33,
+        "ascending": true
+      }
+    },
+    "time": {
+      "values": [
+        "2019-01-01T00:00:00.000000000"
+      ],
+      "n": 1,
+      "dtype": "datetime64[ns]"
+    },
+    "attrs": {
+      "Conventions": "CF-1.4",
+      "bulletin_date": "2021-07-07 00:00:00",
+      "bulletin_type": "operational",
+      "comment": "CMEMS product",
+      "domain_name": "GL12",
+      "easting": "longitude",
+      "field_date": "2021-06-30 00:00:00",
+      "field_julian_date": "26113.0",
+      "field_type": "mean",
+      "forecast_range": "",
+      "forecast_type": "",
+      "history": "2023/06/01 16:20:05 MERCATOR OCEAN Netcdf creation",
+      "institution": "MERCATOR OCEAN",
+      "julian_day_unit": "days since 1950-01-01 00:00:00",
+      "latitude_max": "90.0",
+      "latitude_min": "-80.0",
+      "longitude_max": "179.9166717529297",
+      "longitude_min": "-180.0",
+      "northing": "latitude",
+      "references": "http://www.mercator-ocean.fr",
+      "source": "MERCATOR GLORYS12V1",
+      "title": "daily mean fields from Global Ocean Physics Analysis and Forecast updated Daily",
+      "z_max": "5727.9169921875",
+      "z_min": "0.49402499198913574",
+      "copernicusmarine_version": "2.5.1"
+    },
+    "variables": {
+      "thetao": {
+        "dims": [
+          "time",
+          "depth",
+          "latitude",
+          "longitude"
+        ],
+        "shape": [
+          1,
+          33,
+          2041,
+          4320
+        ],
+        "dtype": "float64",
+        "units": "degrees_C",
+        "cell_methods": "area: mean",
+        "_FillValue": -32767,
+        "scale_factor": 0.0007324442267417908,
+        "add_offset": 21.0
+      },
+      "so": {
+        "dims": [
+          "time",
+          "depth",
+          "latitude",
+          "longitude"
+        ],
+        "shape": [
+          1,
+          33,
+          2041,
+          4320
+        ],
+        "dtype": "float64",
+        "units": "1e-3",
+        "cell_methods": "area: mean",
+        "_FillValue": -32767,
+        "scale_factor": 0.0015259254723787308,
+        "add_offset": -0.0015259254723787308
+      },
+      "uo": {
+        "dims": [
+          "time",
+          "depth",
+          "latitude",
+          "longitude"
+        ],
+        "shape": [
+          1,
+          33,
+          2041,
+          4320
+        ],
+        "dtype": "float64",
+        "units": "m s-1",
+        "cell_methods": "area: mean",
+        "_FillValue": -32767,
+        "scale_factor": 0.0006103701889514923,
+        "add_offset": 0.0
+      },
+      "vo": {
+        "dims": [
+          "time",
+          "depth",
+          "latitude",
+          "longitude"
+        ],
+        "shape": [
+          1,
+          33,
+          2041,
+          4320
+        ],
+        "dtype": "float64",
+        "units": "m s-1",
+        "cell_methods": "area: mean",
+        "_FillValue": -32767,
+        "scale_factor": 0.0006103701889514923,
+        "add_offset": 0.0
+      },
+      "zos": {
+        "dims": [
+          "time",
+          "latitude",
+          "longitude"
+        ],
+        "shape": [
+          1,
+          2041,
+          4320
+        ],
+        "dtype": "float64",
+        "units": "m",
+        "cell_methods": "area: mean",
+        "_FillValue": -32767,
+        "scale_factor": 0.00030518509447574615,
+        "add_offset": 0.0
+      }
+    }
+  },
+  "normalized": {
+    "coords": {
+      "longitude": {
+        "first": -180.0,
+        "last": 179.9166717529297,
+        "n": 4320,
+        "ascending": true,
+        "duplicates": 0,
+        "step_min": 0.0833282470703125,
+        "step_max": 0.083343505859375
+      },
+      "latitude": {
+        "first": -80.0,
+        "last": 90.0,
+        "n": 2041,
+        "ascending": true,
+        "duplicates": 0
+      },
+      "depth": {
+        "first": 0.49402499198913574,
+        "last": 643.5667724609375,
+        "n": 23,
+        "ascending": true
+      }
+    },
+    "time": {
+      "values": [
+        "2019-01-01T00:00:00.000000000"
+      ],
+      "n": 1,
+      "dtype": "datetime64[ns]"
+    },
+    "depth_match_max_m": 0.0,
+    "lat_match_max_deg": 0.0,
+    "lon_match_max_deg": 0.0,
+    "vars": {
+      "thetao": {
+        "shape": [
+          23,
+          2041,
+          4320
+        ],
+        "units": "degrees_C",
+        "dtype": "float64"
+      },
+      "so": {
+        "shape": [
+          23,
+          2041,
+          4320
+        ],
+        "units": "1e-3",
+        "dtype": "float64"
+      },
+      "uo": {
+        "shape": [
+          23,
+          2041,
+          4320
+        ],
+        "units": "m s-1",
+        "dtype": "float64"
+      },
+      "vo": {
+        "shape": [
+          23,
+          2041,
+          4320
+        ],
+        "units": "m s-1",
+        "dtype": "float64"
+      },
+      "zos": {
+        "shape": [
+          2041,
+          4320
+        ],
+        "units": "m",
+        "dtype": "float64"
+      }
+    }
+  },
+  "time_alignment": {
+    "sample_label": "2019-01-01T12:00:00",
+    "truth_label": "2019-01-01T00:00:00.000000000",
+    "alignment": "calendar date; no timestamp shift"
+  }
+}

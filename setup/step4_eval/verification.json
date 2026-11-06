@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-11-05T21:17:04.515699",
+  "checksum_checks": {
+    "official_files": 0,
+    "forecast_files": 0,
+    "truth_raw": 0,
+    "truth_canonical": 0,
+    "note": "sha256sum -c --quiet exit codes from 2026-11-05 run"
+  },
+  "unit_tests": "8/8 passed",
+  "self_check": {
+    "performed": true,
+    "independent_rmse": 0.3887275311755007,
+    "csv_rmse": 0.3887275311755007,
+    "relative_diff": 0.0,
+    "passed": true
+  },
+  "n_level_rows": 1023,
+  "n_summary_rows": 55,
+  "total_model_nonfinite": 0,
+  "all_metrics_finite": true,
+  "pss_min": 0.21334008474297184,
+  "pss_max": 0.5776249875536886,
+  "pss_all_positive": true
+}

@@ -1,0 +1,170 @@
+{
+  "files": {
+    "mask_GLORYS.nc": {
+      "bytes": 6031882,
+      "sha256": "50bc96c8a116053cb06fdfa27b0cfac5a2a77c3db22b8563aa00bf8773fef348"
+    },
+    "max_flux.npy": {
+      "bytes": 192,
+      "sha256": "c34323d55d1f161c5c6c48fe324b88f8c0894bbf03b78c26b7542809414ab1a9"
+    },
+    "max_GLORYS.npy": {
+      "bytes": 314,
+      "sha256": "c7f2be2e8170f2d27ac31ae23a221fb1f254dea1194d6fa44898052a11c1dc77"
+    },
+    "min_flux.npy": {
+      "bytes": 192,
+      "sha256": "35df6f5f48267e5d992b8917fdfdf2f4ef7f788a0a1f13d82fc66a81208bdad1"
+    },
+    "min_GLORYS.npy": {
+      "bytes": 314,
+      "sha256": "f60fa9a13cba8666934b80035ddd8cd8caa86e197fd79f34c229033d1a91305b"
+    },
+    "sample_ERA5_d0.083.nc": {
+      "bytes": 1481451124,
+      "sha256": "31ecc37bed48d975845fff87406e388293078e9bfe004367b36c4414a265937a"
+    },
+    "sample_GLORYS_23lev.nc": {
+      "bytes": 1652131395,
+      "sha256": "5d4c46837c553c258876f01c90e75f8edacf52a8247f3a4ff95c8962b62863d7"
+    },
+    "WenHai_env.tgz": {
+      "bytes": 2289775723,
+      "sha256": "c79f117f0576cb26dbad654c8c8b052770ff0a014de92dcec8e0a0cbcc5c6f9a"
+    },
+    "WenHai.onnx": {
+      "bytes": 251047224,
+      "sha256": "034377b02c2deb28ed990b7d72e8cd7150a65f8e4f1c7b69d84dc78b75f3f022"
+    }
+  },
+  "versions": {
+    "numpy": "1.26.4",
+    "xarray": "2024.7.0",
+    "pandas": "2.2.2",
+    "metpy": "1.6.2",
+    "aerobulk-python": "0.4.0",
+    "onnxruntime": "1.18.1"
+  },
+  "datasets": {
+    "ocean": {
+      "sizes": {
+        "time": 1,
+        "longitude": 4320,
+        "latitude": 2041,
+        "depth": 23
+      },
+      "variables": [
+        "zos",
+        "thetao",
+        "so",
+        "uo",
+        "vo"
+      ]
+    },
+    "forcing": {
+      "sizes": {
+        "latitude": 2041,
+        "longitude": 4320,
+        "nbnd": 2,
+        "time": 10,
+        "bnds": 2
+      },
+      "variables": [
+        "lat",
+        "lon",
+        "lat_bnds",
+        "lon_bnds",
+        "gw",
+        "area",
+        "d2m",
+        "msl",
+        "mtpr",
+        "ssr",
+        "strd",
+        "t2m",
+        "time_bnds",
+        "u10",
+        "v10"
+      ]
+    },
+    "mask": {
+      "sizes": {
+        "zidx": 93,
+        "latitude": 2041,
+        "longitude": 4320
+      },
+      "variables": [
+        "mask"
+      ]
+    }
+  },
+  "initial_time": "2019-01-01T12:00:00.000000000",
+  "forcing_time": [
+    "2019-01-01T11:00:00.000000000",
+    "2019-01-02T11:00:00.000000000",
+    "2019-01-03T11:00:00.000000000",
+    "2019-01-04T11:00:00.000000000",
+    "2019-01-05T11:00:00.000000000",
+    "2019-01-06T11:00:00.000000000",
+    "2019-01-07T11:00:00.000000000",
+    "2019-01-08T11:00:00.000000000",
+    "2019-01-09T11:00:00.000000000",
+    "2019-01-10T11:00:00.000000000"
+  ],
+  "forcing_units": {
+    "lat": "degrees_north",
+    "lon": "degrees_east",
+    "lat_bnds": null,
+    "lon_bnds": null,
+    "gw": null,
+    "area": "steradian",
+    "d2m": "K",
+    "msl": "Pa",
+    "mtpr": "kg m**-2 s**-1",
+    "ssr": "J m**-2",
+    "strd": "J m**-2",
+    "t2m": "K",
+    "time_bnds": null,
+    "u10": "m s**-1",
+    "v10": "m s**-1"
+  },
+  "model_providers": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "model_inputs": [
+    {
+      "name": "input.1",
+      "shape": [
+        1,
+        93,
+        2041,
+        4320
+      ],
+      "type": "tensor(float16)"
+    },
+    {
+      "name": "input.3",
+      "shape": [
+        1,
+        8,
+        2041,
+        4320
+      ],
+      "type": "tensor(float16)"
+    }
+  ],
+  "model_outputs": [
+    {
+      "name": "2501",
+      "shape": [
+        1,
+        93,
+        2041,
+        4320
+      ],
+      "type": "tensor(float16)"
+    }
+  ],
+  "forecast_run": false
+}

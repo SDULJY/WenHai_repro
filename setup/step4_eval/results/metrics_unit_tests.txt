@@ -1,0 +1,11 @@
+/root/autodl-tmp/wenhai_work/eval/test_metrics.py:108: UserWarning: Converting non-nanosecond precision datetime values to nanosecond precision. This behavior can eventually be relaxed in xarray, as it is an artifact from pandas which is now beginning to support non-nanosecond precision values. This warning is caused by passing non-nanosecond np.datetime64 or np.timedelta64 values to the DataArray or Variable constructor; it can be silenced by converting the values to nanosecond precision ahead of time.
+  ds = xr.Dataset(
+PASS test_3d_aggregation
+PASS test_constant_bias
+PASS test_empty_mask
+PASS test_nan_outside_mask_ignored
+PASS test_normalize_coordinates
+PASS test_pss_identity
+PASS test_range_split
+PASS test_zero_error
+ALL 8 TESTS PASSED

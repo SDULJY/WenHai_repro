@@ -1,0 +1,96 @@
+{
+  "actions": {
+    "FETCH": [
+      {
+        "build": "py310hb84050e_0",
+        "build_number": 0,
+        "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+        "constrains": [],
+        "depends": [
+          "libgcc-ng >=12",
+          "libgfortran-ng",
+          "libgfortran5 >=12.3.0",
+          "numpy >=1.22.4,<2.0a0",
+          "python >=3.10,<3.11.0a0",
+          "python_abi 3.10.* *_cp310",
+          "xarray"
+        ],
+        "fn": "aerobulk-python-0.4.0-py310hb84050e_0.conda",
+        "license": "GPL-3.0-only",
+        "md5": "55da5fc315d0a5acb45312eb6c366d3f",
+        "name": "aerobulk-python",
+        "sha256": "f9a6def0e08a32bc3e4e5e5783e1b3c3d4a60e1b3b50e765a8e180f96ded8e4a",
+        "size": 371838,
+        "subdir": "linux-64",
+        "timestamp": 1710865037000,
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/aerobulk-python-0.4.0-py310hb84050e_0.conda",
+        "version": "0.4.0"
+      },
+      {
+        "build": "py310hb13e2d6_0",
+        "build_number": 0,
+        "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+        "constrains": [
+          "numpy-base <0a0"
+        ],
+        "depends": [
+          "libblas >=3.9.0,<4.0a0",
+          "libcblas >=3.9.0,<4.0a0",
+          "libgcc-ng >=12",
+          "liblapack >=3.9.0,<4.0a0",
+          "libstdcxx-ng >=12",
+          "python >=3.10,<3.11.0a0",
+          "python_abi 3.10.* *_cp310"
+        ],
+        "fn": "numpy-1.26.4-py310hb13e2d6_0.conda",
+        "license": "BSD-3-Clause",
+        "md5": "6593de64c935768b6bad3e19b3e978be",
+        "name": "numpy",
+        "sha256": "028fe2ea8e915a0a032b75165f11747770326f3d767e642880540c60a3256425",
+        "size": 7009070,
+        "subdir": "linux-64",
+        "timestamp": 1707225917000,
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/numpy-1.26.4-py310hb13e2d6_0.conda",
+        "version": "1.26.4"
+      }
+    ],
+    "LINK": [
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "py310hb13e2d6_0",
+        "channel": "conda-forge",
+        "dist_name": "numpy-1.26.4-py310hb13e2d6_0",
+        "name": "numpy",
+        "platform": "linux-64",
+        "version": "1.26.4"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "py310hb84050e_0",
+        "channel": "conda-forge",
+        "dist_name": "aerobulk-python-0.4.0-py310hb84050e_0",
+        "name": "aerobulk-python",
+        "platform": "linux-64",
+        "version": "0.4.0"
+      }
+    ],
+    "PREFIX": "/root/autodl-tmp/WenHai/envs/wenhai",
+    "UNLINK": [
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "py310hf9f9071_0",
+        "channel": "conda-forge",
+        "dist_name": "numpy-2.1.0-py310hf9f9071_0",
+        "name": "numpy",
+        "platform": "linux-64",
+        "version": "2.1.0"
+      }
+    ]
+  },
+  "dry_run": true,
+  "prefix": "/root/autodl-tmp/WenHai/envs/wenhai",
+  "success": true
+}
